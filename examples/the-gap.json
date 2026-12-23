@@ -1,0 +1,791 @@
+{
+ "title": "Two friends, one gap",
+ "format": "16:9",
+ "world": {
+  "land": "autumn",
+  "size": 15,
+  "shape": "square",
+  "hills": 0.9,
+  "seed": 21,
+  "water": -1.3,
+  "flat": [
+   [
+    -9,
+    0,
+    5,
+    1
+   ],
+   [
+    9,
+    0,
+    5,
+    1
+   ],
+   [
+    0,
+    -13,
+    3,
+    -3
+   ],
+   [
+    0,
+    -7,
+    3,
+    -3
+   ],
+   [
+    0,
+    0,
+    3,
+    -3
+   ],
+   [
+    0,
+    7,
+    3,
+    -3
+   ],
+   [
+    0,
+    13,
+    3,
+    -3
+   ]
+  ]
+ },
+ "cast": [
+  {
+   "id": "pip",
+   "color": "orange",
+   "scarf": "blue",
+   "at": [
+    -7,
+    2
+   ]
+  },
+  {
+   "id": "moss",
+   "color": "teal",
+   "scarf": "yellow",
+   "top": "ears",
+   "at": [
+    7,
+    2
+   ]
+  }
+ ],
+ "start": [
+  {
+   "kind": "house",
+   "at": [
+    -11,
+    -3
+   ]
+  },
+  {
+   "kind": "house",
+   "at": [
+    11,
+    -3
+   ],
+   "color": "stone",
+   "roof": "blue"
+  },
+  {
+   "kind": "tree",
+   "at": [
+    -13,
+    -9
+   ],
+   "color": "orange"
+  },
+  {
+   "kind": "tree",
+   "at": [
+    13,
+    -9
+   ],
+   "color": "yellow"
+  },
+  {
+   "kind": "lamp",
+   "at": [
+    -6,
+    -3
+   ]
+  },
+  {
+   "kind": "lamp",
+   "at": [
+    6,
+    -3
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "title": "The gap",
+   "beats": [
+    {
+     "say": "Pip and Moss are neighbors. They have never met.",
+     "cam": {
+      "az": 18,
+      "el": 30,
+      "dist": 38,
+      "look": [
+       0,
+       1,
+       0
+      ],
+      "orbit": 2
+     }
+    },
+    {
+     "say": "Between them is a river, seven blocks wide.",
+     "cam": {
+      "az": 0,
+      "el": 22,
+      "dist": 24,
+      "look": [
+       0,
+       0,
+       1
+      ]
+     },
+     "bubble": {
+      "pip": "Hello!"
+     }
+    },
+    {
+     "say": "Every morning Pip waves. Every morning Moss waves back.",
+     "cam": {
+      "az": -8,
+      "el": 18,
+      "dist": 18,
+      "look": [
+       5,
+       1,
+       2
+      ]
+     },
+     "bubble": {
+      "moss": "Hello!"
+     },
+     "mood": {
+      "moss": "jump"
+     }
+    },
+    {
+     "say": "Then one day Pip bakes a cake. A cake is no good from seven blocks away.",
+     "cam": {
+      "az": 12,
+      "el": 20,
+      "dist": 14,
+      "look": "pip"
+     },
+     "build": [
+      {
+       "kind": "blocks",
+       "id": "cake",
+       "at": [
+        -5,
+        4
+       ],
+       "list": [
+        [
+         0,
+         0,
+         0,
+         "gold"
+        ],
+        [
+         0,
+         1,
+         0,
+         "white",
+         0.8
+        ],
+        [
+         0,
+         1.8,
+         0,
+         "red",
+         0.3
+        ]
+       ],
+       "sec": 1
+      }
+     ],
+     "mood": {
+      "pip": "jump"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Try one: jump",
+   "beats": [
+    {
+     "say": "Plan one is simple. Take a run at it, and jump.",
+     "cam": {
+      "az": 10,
+      "el": 18,
+      "dist": 22,
+      "look": [
+       -5,
+       1,
+       2
+      ]
+     },
+     "walk": {
+      "pip": [
+       -13,
+       2
+      ]
+     }
+    },
+    {
+     "say": "Pip can jump two blocks. The river has five more.",
+     "cam": {
+      "az": 6,
+      "el": 20,
+      "dist": 22,
+      "look": [
+       -1,
+       0,
+       2
+      ]
+     },
+     "walk": {
+      "pip": {
+       "to": [
+        -1,
+        2
+       ],
+       "y": -2,
+       "sec": 1.6
+      }
+     },
+     "count": {
+      "label": "Blocks short:",
+      "value": 5
+     }
+    },
+    {
+     "say": "Splash. Moss saw the whole thing.",
+     "cam": {
+      "az": -10,
+      "el": 16,
+      "dist": 16,
+      "look": "moss"
+     },
+     "bubble": {
+      "moss": "..."
+     }
+    },
+    {
+     "say": "So jumping is out. The gap is not going to get any smaller.",
+     "cam": {
+      "az": 14,
+      "el": 22,
+      "dist": 20,
+      "look": [
+       -6,
+       1,
+       2
+      ]
+     },
+     "walk": {
+      "pip": [
+       -7,
+       2
+      ]
+     },
+     "mood": {
+      "pip": "no"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Try two: a quick bridge",
+   "beats": [
+    {
+     "say": "Plan two. Planks, straight across, done before lunch.",
+     "cam": {
+      "az": 16,
+      "el": 30,
+      "dist": 26,
+      "look": [
+       0,
+       1,
+       2
+      ]
+     },
+     "build": [
+      {
+       "kind": "bridge",
+       "id": "b1",
+       "at": [
+        0,
+        2
+       ],
+       "len": 8,
+       "y": 1
+      }
+     ],
+     "mood": {
+      "pip": "work"
+     }
+    },
+    {
+     "say": "It looks great. It is holding itself up with nothing at all.",
+     "cam": {
+      "az": 4,
+      "el": 6,
+      "dist": 20,
+      "look": [
+       0,
+       0,
+       2
+      ]
+     },
+     "bubble": {
+      "pip": "Ta-da!"
+     }
+    },
+    {
+     "say": "Pip picks up the cake and starts to walk.",
+     "cam": {
+      "az": 20,
+      "el": 20,
+      "dist": 18,
+      "look": [
+       -2,
+       2,
+       2
+      ]
+     },
+     "walk": {
+      "pip": {
+       "to": [
+        -1,
+        2
+       ],
+       "y": 2,
+       "sec": 2
+      }
+     },
+     "remove": [
+      "cake"
+     ]
+    },
+    {
+     "say": "And that is when it rains.",
+     "time": "storm",
+     "cam": {
+      "az": 26,
+      "el": 18,
+      "dist": 24,
+      "look": [
+       0,
+       1,
+       2
+      ]
+     },
+     "bubble": {
+      "pip": "!"
+     },
+     "mood": {
+      "pip": "shake"
+     }
+    },
+    {
+     "say": "The river comes up, and the bridge goes down.",
+     "water": 0.7,
+     "cam": {
+      "az": 12,
+      "el": 22,
+      "dist": 26,
+      "look": [
+       0,
+       1,
+       2
+      ]
+     },
+     "remove": [
+      "b1"
+     ],
+     "how": "fall",
+     "walk": {
+      "pip": {
+       "to": [
+        -7,
+        2
+       ],
+       "sec": 0.9
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "What went wrong",
+   "beats": [
+    {
+     "say": "That night Pip sits by the lamp and thinks about it.",
+     "time": "night",
+     "water": -1.3,
+     "cam": {
+      "az": 24,
+      "el": 16,
+      "dist": 15,
+      "look": "pip"
+     },
+     "bubble": {
+      "pip": "Hmm"
+     }
+    },
+    {
+     "say": "The planks were fine. What was missing was something under them.",
+     "cam": {
+      "az": 0,
+      "el": 14,
+      "dist": 24,
+      "look": [
+       0,
+       0,
+       2
+      ]
+     }
+    },
+    {
+     "say": "And across the water, another lamp is still on.",
+     "cam": {
+      "az": -18,
+      "el": 16,
+      "dist": 15,
+      "look": "moss"
+     },
+     "bubble": {
+      "moss": "?"
+     }
+    },
+    {
+     "say": "Moss has been thinking too. Moss has a lot of stone.",
+     "cam": {
+      "az": -26,
+      "el": 22,
+      "dist": 18,
+      "look": [
+       8,
+       1,
+       3
+      ]
+     },
+     "build": [
+      {
+       "kind": "blocks",
+       "id": "pile",
+       "at": [
+        6,
+        5
+       ],
+       "list": [
+        [
+         0,
+         0,
+         0,
+         "stone"
+        ],
+        [
+         1,
+         0,
+         0,
+         "stone"
+        ],
+        [
+         0,
+         0,
+         1,
+         "stone"
+        ],
+        [
+         1,
+         0,
+         1,
+         "stone"
+        ],
+        [
+         0,
+         1,
+         0,
+         "stone"
+        ],
+        [
+         1,
+         1,
+         1,
+         "stone"
+        ]
+       ],
+       "sec": 1.6
+      }
+     ],
+     "mood": {
+      "moss": "work"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Try three: together",
+   "beats": [
+    {
+     "say": "In the morning they start from both sides. Stone first.",
+     "time": "day",
+     "cam": {
+      "az": 10,
+      "el": 24,
+      "dist": 24,
+      "look": [
+       0,
+       0,
+       2
+      ]
+     },
+     "build": [
+      {
+       "kind": "pillar",
+       "id": "p1",
+       "at": [
+        -2,
+        1
+       ],
+       "y": -3,
+       "h": 4
+      },
+      {
+       "kind": "pillar",
+       "id": "p2",
+       "at": [
+        -2,
+        3
+       ],
+       "y": -3,
+       "h": 4,
+       "wait": 0.6
+      },
+      {
+       "kind": "pillar",
+       "id": "p3",
+       "at": [
+        2,
+        1
+       ],
+       "y": -3,
+       "h": 4,
+       "wait": 1
+      },
+      {
+       "kind": "pillar",
+       "id": "p4",
+       "at": [
+        2,
+        3
+       ],
+       "y": -3,
+       "h": 4,
+       "wait": 1.4
+      }
+     ],
+     "remove": [
+      "pile"
+     ],
+     "mood": {
+      "pip": "work",
+      "moss": "work"
+     }
+    },
+    {
+     "say": "Four pillars, all the way down to the riverbed.",
+     "cam": {
+      "az": 2,
+      "el": 4,
+      "dist": 18,
+      "look": [
+       0,
+       0,
+       2
+      ]
+     },
+     "count": {
+      "label": "Pillars:",
+      "from": 0,
+      "value": 4
+     }
+    },
+    {
+     "say": "Then the planks go on top. The same planks as last time.",
+     "cam": {
+      "az": 16,
+      "el": 30,
+      "dist": 24,
+      "look": [
+       0,
+       1,
+       2
+      ]
+     },
+     "build": [
+      {
+       "kind": "bridge",
+       "id": "b2",
+       "at": [
+        0,
+        2
+       ],
+       "len": 8,
+       "y": 1
+      }
+     ]
+    },
+    {
+     "say": "Here comes the rain again. The river rises, and pushes, and nothing moves.",
+     "time": "storm",
+     "water": 0.7,
+     "cam": {
+      "az": -6,
+      "el": 20,
+      "dist": 24,
+      "look": [
+       0,
+       1,
+       2
+      ],
+      "orbit": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Cake",
+   "beats": [
+    {
+     "say": "So Pip walks out, and Moss walks out.",
+     "time": "sunset",
+     "water": -1.3,
+     "cam": {
+      "az": 8,
+      "el": 18,
+      "dist": 22,
+      "look": [
+       0,
+       2,
+       2
+      ]
+     },
+     "walk": {
+      "pip": {
+       "to": [
+        -1.2,
+        2
+       ],
+       "y": 2
+      },
+      "moss": {
+       "to": [
+        1.2,
+        2
+       ],
+       "y": 2
+      }
+     }
+    },
+    {
+     "say": "Right in the middle, over the water, they finally say hello.",
+     "cam": {
+      "az": 0,
+      "el": 12,
+      "dist": 13,
+      "look": [
+       0,
+       3,
+       2
+      ]
+     },
+     "bubble": {
+      "pip": "Hello!",
+      "moss": "Hello!"
+     }
+    },
+    {
+     "say": "The cake is a little wet. It is a very good cake.",
+     "cam": {
+      "az": -12,
+      "el": 16,
+      "dist": 14,
+      "look": [
+       0,
+       3,
+       2
+      ]
+     },
+     "build": [
+      {
+       "kind": "blocks",
+       "id": "cake2",
+       "at": [
+        0,
+        3
+       ],
+       "y": 2,
+       "list": [
+        [
+         0,
+         0,
+         0,
+         "gold",
+         0.8
+        ],
+        [
+         0,
+         0.8,
+         0,
+         "white",
+         0.6
+        ],
+        [
+         0,
+         1.4,
+         0,
+         "red",
+         0.25
+        ]
+       ],
+       "sec": 0.8
+      }
+     ],
+     "mood": {
+      "pip": "jump",
+      "moss": "jump"
+     }
+    },
+    {
+     "say": "One side can start a bridge. It takes two to hold it up.",
+     "cam": {
+      "az": 18,
+      "el": 26,
+      "dist": 40,
+      "look": [
+       0,
+       1,
+       0
+      ],
+      "orbit": 3
+     }
+    }
+   ]
+  }
+ ]
+}
